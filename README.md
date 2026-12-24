@@ -44,6 +44,14 @@ space.json Space 元信息
 ```
 
 ## 截图
+<img width="960" height="2304" alt="1微信图片_20261224162657_54_2" src="https://github.com/user-attachments/assets/f7931e16-07a8-4cf0-bd54-f4a19cc2dcad" />
+<img width="1260" height="2800" alt="2微信图片_20261224162700_55_2" src="https://github.com/user-attachments/assets/f6c233bc-64ce-427e-bfd4-a5bb2e0a601e" />
+<img width="1260" height="2800" alt="3微信图片_20261224162700_56_2" src="https://github.com/user-attachments/assets/8485c78e-3f7e-4e98-b593-7809bdf8d970" />
+<img width="1260" height="2800" alt="4微信图片_20261224162701_57_2" src="https://github.com/user-attachments/assets/4b6c2e2f-3ceb-450b-8ebf-9921e08a6f29" />
+<img width="1260" height="2800" alt="5微信图片_20261224162702_58_2" src="https://github.com/user-attachments/assets/7d201aa9-395d-421f-9cc4-a7e61f33fe1d" />
+<img width="1260" height="2800" alt="6微信图片_20261224162703_59_2" src="https://github.com/user-attachments/assets/03d4c545-a141-4b22-aa61-98938ac41dd4" />
+<img width="1260" height="2800" alt="7微信图片_20261224162704_60_2" src="https://github.com/user-attachments/assets/35352ee7-7cfd-4aa1-9337-54d5ef6cb63f" />
+<img width="1260" height="3242" alt="8微信图片_20261224162705_61_2" src="https://github.com/user-attachments/assets/5cead613-c1a5-4048-81c2-1003d9f68458" />
 
 （占位：在 Muse 里打开 Space 后自行截图放到 `docs/` 并在此引用。）
 
