@@ -12,6 +12,16 @@
 - **工作区存储**：磁盘总量/已用/可用、文件分类构成、大文件清单（最大的 30 个文件，可展开和重新扫描）。
 - 打开自动同步、每小时定时同步、手动刷新；同步状态（正常/延迟/失败）一眼可见。
 
+## 截图
+<img  alt="1微信图片_20261224162657_54_2" src="https://github.com/user-attachments/assets/f7931e16-07a8-4cf0-bd54-f4a19cc2dcad" width="300" />
+<img  alt="2微信图片_20261224162700_55_2" src="https://github.com/user-attachments/assets/f6c233bc-64ce-427e-bfd4-a5bb2e0a601e" width="300" />
+<img  alt="3微信图片_20261224162700_56_2" src="https://github.com/user-attachments/assets/8485c78e-3f7e-4e98-b593-7809bdf8d970" width="300" />
+<img  alt="4微信图片_20261224162701_57_2" src="https://github.com/user-attachments/assets/4b6c2e2f-3ceb-450b-8ebf-9921e08a6f29" width="300" />
+<img  alt="5微信图片_20261224162702_58_2" src="https://github.com/user-attachments/assets/7d201aa9-395d-421f-9cc4-a7e61f33fe1d" width="300" />
+<img  alt="6微信图片_20261224162703_59_2" src="https://github.com/user-attachments/assets/03d4c545-a141-4b22-aa61-98938ac41dd4" width="300" />
+<img  alt="7微信图片_20261224162704_60_2" src="https://github.com/user-attachments/assets/35352ee7-7cfd-4aa1-9337-54d5ef6cb63f" width="300" />
+<img  alt="8微信图片_20261224162705_61_2" src="https://github.com/user-attachments/assets/5cead613-c1a5-4048-81c2-1003d9f68458" width="300" />
+
 ## 数据口径（重要）
 
 Muse 官方只公布周额度已用百分比、重置时间和额外 token 余额，不公布每日/每小时 token 明细，也不公布对话 / Space 构建 / 后台自动的分类拆分和生图生视频用量。
@@ -42,18 +52,6 @@ server/    server actions、统计引擎（stats.ts）、特权数据读取（pr
 drizzle/   SQLite 迁移
 space.json Space 元信息
 ```
-
-## 截图
-<img  alt="1微信图片_20261224162657_54_2" src="https://github.com/user-attachments/assets/f7931e16-07a8-4cf0-bd54-f4a19cc2dcad" width="300" />
-<img  alt="2微信图片_20261224162700_55_2" src="https://github.com/user-attachments/assets/f6c233bc-64ce-427e-bfd4-a5bb2e0a601e" width="300" />
-<img  alt="3微信图片_20261224162700_56_2" src="https://github.com/user-attachments/assets/8485c78e-3f7e-4e98-b593-7809bdf8d970" width="300" />
-<img  alt="4微信图片_20261224162701_57_2" src="https://github.com/user-attachments/assets/4b6c2e2f-3ceb-450b-8ebf-9921e08a6f29" width="300" />
-<img  alt="5微信图片_20261224162702_58_2" src="https://github.com/user-attachments/assets/7d201aa9-395d-421f-9cc4-a7e61f33fe1d" width="300" />
-<img  alt="6微信图片_20261224162703_59_2" src="https://github.com/user-attachments/assets/03d4c545-a141-4b22-aa61-98938ac41dd4" width="300" />
-<img  alt="7微信图片_20261224162704_60_2" src="https://github.com/user-attachments/assets/35352ee7-7cfd-4aa1-9337-54d5ef6cb63f" width="300" />
-<img  alt="8微信图片_20261224162705_61_2" src="https://github.com/user-attachments/assets/5cead613-c1a5-4048-81c2-1003d9f68458" width="300" />
-
-（占位：在 Muse 里打开 Space 后自行截图放到 `docs/` 并在此引用。）
 
 ## 协议
 
