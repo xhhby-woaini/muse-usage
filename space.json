@@ -1,0 +1,8 @@
+{
+  "description": "Muse 用量与账单面板，显示剩余用量、今日用量、趋势累计和云空间占用。",
+  "entry": "client/dist/index.html",
+  "name": "用量与账单",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "yong-liang-yu-zhang-dan"
+}

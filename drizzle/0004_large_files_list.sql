@@ -1,0 +1,6 @@
+CREATE TABLE large_files (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  taken_at INTEGER NOT NULL,
+  path TEXT NOT NULL,
+  bytes INTEGER NOT NULL
+);

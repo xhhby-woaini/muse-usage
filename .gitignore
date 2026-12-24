@@ -1,0 +1,10 @@
+node_modules/
+dist/
+app.db
+app.db-shm
+app.db-wal
+*.tsbuildinfo*
+.harness/
+audits/
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*

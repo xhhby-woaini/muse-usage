@@ -1,0 +1,217 @@
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 52px;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #eef1f6;
+  --surface: #ffffff;
+  --text: #1c1c1e;
+  --dim: #6e6e73;
+  --border: rgba(60, 60, 67, 0.14);
+  --accent: #0a84ff;
+  --on-accent: #ffffff;
+  --radius: 28px;
+  --glass-opacity: 50%;
+  --glass-blur: 18px;
+  --glass-edge: rgba(255, 255, 255, 0.65);
+  --glass-shadow: 0 12px 36px rgba(31, 45, 80, 0.10), 0 2px 8px rgba(31, 45, 80, 0.06);
+  --track: rgba(120, 120, 128, 0.18);
+  --bar-grey: rgba(142, 142, 147, 0.38);
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b0d12;
+    --surface: #1c1f26;
+    --text: #f5f5f7;
+    --dim: #98989f;
+    --border: rgba(255, 255, 255, 0.12);
+    --accent: #0a84ff;
+    --on-accent: #ffffff;
+    --glass-edge: rgba(255, 255, 255, 0.16);
+    --glass-shadow: 0 12px 36px rgba(0, 0, 0, 0.45), 0 2px 8px rgba(0, 0, 0, 0.35);
+    --track: rgba(120, 120, 128, 0.32);
+    --bar-grey: rgba(142, 142, 147, 0.45);
+  }
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2rem;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC",
+      "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Soft colour field behind the glass so translucency and blur are visible. */
+.aurora {
+  background:
+    radial-gradient(560px 380px at 8% -4%, rgba(10, 132, 255, 0.30), transparent 65%),
+    radial-gradient(520px 360px at 96% 12%, rgba(255, 159, 10, 0.24), transparent 65%),
+    radial-gradient(640px 460px at 50% 108%, rgba(50, 173, 230, 0.26), transparent 65%),
+    radial-gradient(420px 320px at 88% 78%, rgba(191, 90, 242, 0.16), transparent 65%),
+    var(--bg);
+  background-attachment: fixed;
+}
+
+@media (prefers-color-scheme: dark) {
+  .aurora {
+    background:
+      radial-gradient(560px 380px at 8% -4%, rgba(10, 132, 255, 0.34), transparent 65%),
+      radial-gradient(520px 360px at 96% 12%, rgba(255, 159, 10, 0.20), transparent 65%),
+      radial-gradient(640px 460px at 50% 108%, rgba(50, 173, 230, 0.24), transparent 65%),
+      radial-gradient(420px 320px at 88% 78%, rgba(191, 90, 242, 0.20), transparent 65%),
+      var(--bg);
+    background-attachment: fixed;
+  }
+}
+
+/* iOS liquid-glass card: translucent surface, backdrop blur, bright rim. */
+.glass {
+  background: color-mix(in srgb, var(--surface) var(--glass-opacity), transparent);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.8);
+  backdrop-filter: blur(var(--glass-blur)) saturate(1.8);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--radius);
+  box-shadow: var(--glass-shadow), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.glass-inset {
+  background: color-mix(in srgb, var(--text) 5%, transparent);
+  border-radius: 20px;
+}
+
+.glass-btn {
+  background: color-mix(in srgb, var(--surface) var(--glass-opacity), transparent);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.8);
+  backdrop-filter: blur(var(--glass-blur)) saturate(1.8);
+  border: 1px solid var(--glass-edge);
+  box-shadow: 0 6px 18px rgba(31, 45, 80, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  transition: transform 0.15s ease;
+}
+.glass-btn:active {
+  transform: scale(0.92);
+}
+
+@keyframes card-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+.card-in {
+  animation: card-in 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes sheet-in {
+  from {
+    opacity: 0;
+    transform: translateY(28px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+.sheet-in {
+  animation: sheet-in 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.bar-grow {
+  transition: height 0.6s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s ease, opacity 0.25s ease;
+}
+.fill-grow {
+  transition: width 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.spinning {
+  animation: spin 0.9s linear infinite;
+}
+
+/* iOS-style range slider */
+input[type="range"].ios-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 28px;
+  background: transparent;
+}
+input[type="range"].ios-range::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 3px;
+  background: var(--track);
+}
+input[type="range"].ios-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  margin-top: -11px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #fff;
+  border: 0.5px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.18), 0 0 1px rgba(0, 0, 0, 0.12);
+}
+input[type="range"].ios-range::-moz-range-track {
+  height: 6px;
+  border-radius: 3px;
+  background: var(--track);
+}
+input[type="range"].ios-range::-moz-range-thumb {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #fff;
+  border: 0.5px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.18);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-in,
+  .sheet-in {
+    animation: none;
+  }
+  .bar-grow,
+  .fill-grow,
+  .glass-btn {
+    transition: none;
+  }
+}
